@@ -1,4 +1,12 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Liquid Flow Hero (Shreyansh Soni)
+
+Interactive WebGL hero built with Next.js (App Router) and Tailwind. A custom Three.js liquid background (via `threejs-components` CDN) sits behind a responsive CTA layout with social links (GitHub, LinkedIn, Instagram). Styling leans toward a Webflow-like gradient aesthetic.
+
+- Background: procedural gradient mapped onto a liquid plane (Three.js helper)
+- UI: Tailwind-driven responsive hero, lucide-react icons, personal badge + socials
+- Fonts: Vercel Geist Sans/Mono via `next/font`
+
+## Getting Started
 
 ## Getting Started
 
